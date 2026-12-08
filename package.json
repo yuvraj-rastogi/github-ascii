@@ -1,0 +1,29 @@
+{
+  "name": "ascii-api",
+  "version": "1.0.0",
+  "description": "Configurable lossless SVG terminal profile card generator for GitHub READMEs.",
+  "type": "module",
+  "main": "api/card.js",
+  "scripts": {
+    "dev": "node dev.js",
+    "start": "node dev.js",
+    "build": "node scripts/build.js",
+    "test": "node tests/card.test.js"
+  },
+  "keywords": [
+    "svg",
+    "github-readme",
+    "vercel",
+    "serverless",
+    "terminal",
+    "ascii-art",
+    "donut"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^65.12.1"
+  }
+}
