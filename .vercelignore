@@ -1,11 +1,7 @@
 dev.js
-test.js
+tests/
 docs/
-export/
-.structure
 README.md
-ASCII/
-mobius_strip.js
-scripts/
+guide.md
+vercel.png
 .github/
-

@@ -1,5 +1,5 @@
 {
-  "name": "ascii-api",
+  "name": "github-ascii",
   "version": "1.0.0",
   "description": "Configurable lossless SVG terminal profile card generator for GitHub READMEs.",
   "type": "module",
